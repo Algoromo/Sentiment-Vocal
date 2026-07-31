@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# Modèles / cache Hugging Face
+.cache/
+models_cache/
+~/.cache/huggingface/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sortie et logs
+*.log
+outputs/
+runs/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Audios de démo régénérables via scripts/generate_samples.py
+tests/audio_samples/*.mp3
+tests/audio_samples/*.wav
+
+DL_FINAL_EXAMEN.pdf
+

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.git/
+.gitignore
+.pytest_cache/
+tests/audio_samples/*.mp3
+tests/audio_samples/*.wav
+outputs/
+*.log
+.ipynb_checkpoints/
